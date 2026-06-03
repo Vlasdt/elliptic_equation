@@ -2,7 +2,6 @@ use crate::plot::visualize_surface_plotly;
 
 mod plot;
 
-// Параметры задачи для варианта 3: k = 3 => α = 0.6
 const ALPHA: f64 = 0.6;
 const EPS: f64 = 1e-4;
 const MAX_ITER: usize = 200_000;
@@ -203,4 +202,3 @@ fn main() {
     println!("   (E - τ/2·Λ_x) u^{{n+1/2}} = (E + τ/2·Λ_y) u^n + τ/2·f");
     println!("   (E - τ/2·Λ_y) u^{{n+1}} = (E + τ/2·Λ_x) u^{{n+1/2}} + τ/2·f.");
 }
-
